@@ -1,0 +1,35 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+.env
+.env.local
+.env*.local
+.env*.bak
+dist
+build
+*.egg-info
+.pytest_cache
+.ruff_cache
+htmlcov
+.coverage
+.mypy_cache
+.DS_Store
+node_modules
+.worktrees
+.env.test
+supabase/.branches
+supabase/.temp
+web/.env.local
+web/.next
+web/node_modules
+web/playwright-report
+web/test-results
+web/tests/e2e/.auth
+.claude/.review-pass
+
+# Generated benchmark artifacts
+p0-baseline.json
+# Supabase Studio scratch queries
+supabase/snippets/

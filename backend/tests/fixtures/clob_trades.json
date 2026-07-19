@@ -1,0 +1,23 @@
+{
+  "data": [
+    {
+      "id": "trade-0001",
+      "taker_order_id": "0xorder0001",
+      "market": "0x26f4521b",
+      "asset_id": "98995001883",
+      "side": "BUY",
+      "size": "11.36",
+      "price": "0.064",
+      "fee_rate_bps": "0",
+      "status": "CONFIRMED",
+      "match_time": "1782465278",
+      "last_update": "1782465280",
+      "outcome": "Yes",
+      "bucket_index": 0,
+      "owner": "api-key-uuid",
+      "maker_address": "0xf5fdDBCe123348",
+      "transaction_hash": "0x248dc83d"
+    }
+  ],
+  "next_cursor": "LTE="
+}

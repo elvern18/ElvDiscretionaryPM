@@ -1,0 +1,30 @@
+[
+  {
+    "proxyWallet": "0xf5fdDBCe123348",
+    "asset": "98995001883",
+    "conditionId": "0x26f4521b",
+    "size": 11.36,
+    "avgPrice": 0.064,
+    "curPrice": 0.08,
+    "initialValue": 0.72704,
+    "currentValue": 0.9088,
+    "cashPnl": 0.18176,
+    "percentPnl": 25.0,
+    "realizedPnl": 0.0,
+    "percentRealizedPnl": 0.0,
+    "totalBought": 0.72704,
+    "redeemable": false,
+    "mergeable": false,
+    "negativeRisk": true,
+    "outcome": "Yes",
+    "outcomeIndex": 0,
+    "oppositeOutcome": "No",
+    "oppositeAsset": "98995001884",
+    "endDate": "2026-12-31T00:00:00Z",
+    "title": "Will Ousmane Dembele win the 2026 Ballon d'Or?",
+    "slug": "dembele-ballon-dor-2026",
+    "icon": "https://img/icon.png",
+    "eventId": "evt-123",
+    "eventSlug": "ballon-dor-2026"
+  }
+]

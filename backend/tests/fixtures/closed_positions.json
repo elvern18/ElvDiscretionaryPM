@@ -1,0 +1,21 @@
+[
+  {
+    "proxyWallet": "0xf5fdDBCe123348",
+    "asset": "55512340669",
+    "conditionId": "0x9ad70669",
+    "avgPrice": 0.45,
+    "totalBought": 416.66,
+    "realizedPnl": 509.26,
+    "curPrice": 1.0,
+    "outcome": "Yes",
+    "outcomeIndex": 0,
+    "oppositeOutcome": "No",
+    "oppositeAsset": "55512340670",
+    "title": "Will France win the 2026 World Cup?",
+    "slug": "france-world-cup-2026",
+    "icon": "https://img/icon2.png",
+    "eventSlug": "world-cup-2026",
+    "endDate": "2026-07-19T00:00:00Z",
+    "timestamp": 1782447043
+  }
+]

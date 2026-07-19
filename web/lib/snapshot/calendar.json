@@ -1,0 +1,3611 @@
+{
+  "years": {
+    "2024": {
+      "year": 2024,
+      "total_pnl": 389.652319,
+      "best_day": {
+        "day": "2024-12-23",
+        "realized_pnl": 326.891535,
+        "trades": 0,
+        "return_pct": 0.34674308
+      },
+      "worst_day": {
+        "day": "2024-11-19",
+        "realized_pnl": 0.0,
+        "trades": 8,
+        "return_pct": 0.79627327
+      },
+      "cells": [
+        {
+          "day": "2024-11-19",
+          "realized_pnl": 0.0,
+          "trades": 8,
+          "return_pct": 0.79627327
+        },
+        {
+          "day": "2024-11-20",
+          "realized_pnl": 56.251587,
+          "trades": 2,
+          "return_pct": -0.18293333
+        },
+        {
+          "day": "2024-11-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00297493
+        },
+        {
+          "day": "2024-11-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2024-11-23",
+          "realized_pnl": 6.509197,
+          "trades": 14,
+          "return_pct": -0.0267179
+        },
+        {
+          "day": "2024-11-24",
+          "realized_pnl": 0.0,
+          "trades": 7,
+          "return_pct": 0.03466296
+        },
+        {
+          "day": "2024-11-25",
+          "realized_pnl": 0.0,
+          "trades": 2,
+          "return_pct": -0.06835765
+        },
+        {
+          "day": "2024-11-26",
+          "realized_pnl": 0.0,
+          "trades": 2,
+          "return_pct": 0.01077662
+        },
+        {
+          "day": "2024-11-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00831207
+        },
+        {
+          "day": "2024-11-28",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": 0.00973201
+        },
+        {
+          "day": "2024-11-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.02366313
+        },
+        {
+          "day": "2024-11-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.02446258
+        },
+        {
+          "day": "2024-12-01",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": 0.05272384
+        },
+        {
+          "day": "2024-12-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.04491161
+        },
+        {
+          "day": "2024-12-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.0028555
+        },
+        {
+          "day": "2024-12-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01804443
+        },
+        {
+          "day": "2024-12-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01246846
+        },
+        {
+          "day": "2024-12-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0695648
+        },
+        {
+          "day": "2024-12-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00126752
+        },
+        {
+          "day": "2024-12-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00126474
+        },
+        {
+          "day": "2024-12-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.13140123
+        },
+        {
+          "day": "2024-12-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.21649238
+        },
+        {
+          "day": "2024-12-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.0535105
+        },
+        {
+          "day": "2024-12-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.04574678
+        },
+        {
+          "day": "2024-12-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.03058658
+        },
+        {
+          "day": "2024-12-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01780256
+        },
+        {
+          "day": "2024-12-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01867218
+        },
+        {
+          "day": "2024-12-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01977254
+        },
+        {
+          "day": "2024-12-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01909375
+        },
+        {
+          "day": "2024-12-18",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": 0.01386264
+        },
+        {
+          "day": "2024-12-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.03784852
+        },
+        {
+          "day": "2024-12-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02004247
+        },
+        {
+          "day": "2024-12-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01383996
+        },
+        {
+          "day": "2024-12-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00155935
+        },
+        {
+          "day": "2024-12-23",
+          "realized_pnl": 326.891535,
+          "trades": 0,
+          "return_pct": 0.34674308
+        },
+        {
+          "day": "2024-12-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00092774
+        },
+        {
+          "day": "2024-12-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00208936
+        },
+        {
+          "day": "2024-12-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00104687
+        },
+        {
+          "day": "2024-12-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.0005822
+        },
+        {
+          "day": "2024-12-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00104858
+        },
+        {
+          "day": "2024-12-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00046652
+        },
+        {
+          "day": "2024-12-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00035006
+        },
+        {
+          "day": "2024-12-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00023329
+        }
+      ]
+    },
+    "2025": {
+      "year": 2025,
+      "total_pnl": 0.0,
+      "best_day": {
+        "day": "2025-01-01",
+        "realized_pnl": 0.0,
+        "trades": 0,
+        "return_pct": -0.00046669
+      },
+      "worst_day": {
+        "day": "2025-01-01",
+        "realized_pnl": 0.0,
+        "trades": 0,
+        "return_pct": -0.00046669
+      },
+      "cells": [
+        {
+          "day": "2025-01-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00046669
+        },
+        {
+          "day": "2025-01-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-01-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-02-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-03-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-04-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-05-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-06-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-07-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-08-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-09-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-10-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-11-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2025-12-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        }
+      ]
+    },
+    "2026": {
+      "year": 2026,
+      "total_pnl": 1378.686236,
+      "best_day": {
+        "day": "2026-06-26",
+        "realized_pnl": 676.746959,
+        "trades": 7,
+        "return_pct": 0.20255699
+      },
+      "worst_day": {
+        "day": "2026-05-30",
+        "realized_pnl": -713.614886,
+        "trades": 12,
+        "return_pct": -0.37340754
+      },
+      "cells": [
+        {
+          "day": "2026-01-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-01-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-02-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-03-31",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-07",
+          "realized_pnl": 0.0,
+          "trades": 3,
+          "return_pct": -0.00949945
+        },
+        {
+          "day": "2026-04-08",
+          "realized_pnl": 0.0,
+          "trades": 7,
+          "return_pct": 0.00349468
+        },
+        {
+          "day": "2026-04-09",
+          "realized_pnl": 0.0,
+          "trades": 8,
+          "return_pct": 0.00233078
+        },
+        {
+          "day": "2026-04-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00136132
+        },
+        {
+          "day": "2026-04-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00503255
+        },
+        {
+          "day": "2026-04-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01789451
+        },
+        {
+          "day": "2026-04-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01145249
+        },
+        {
+          "day": "2026-04-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-15",
+          "realized_pnl": 46.0,
+          "trades": 0,
+          "return_pct": 0.04988259
+        },
+        {
+          "day": "2026-04-16",
+          "realized_pnl": -6.040097,
+          "trades": 63,
+          "return_pct": -0.0295005
+        },
+        {
+          "day": "2026-04-17",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": -0.00037391
+        },
+        {
+          "day": "2026-04-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0348151
+        },
+        {
+          "day": "2026-04-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00818356
+        },
+        {
+          "day": "2026-04-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00672867
+        },
+        {
+          "day": "2026-04-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.0
+        },
+        {
+          "day": "2026-04-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01323039
+        },
+        {
+          "day": "2026-04-23",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00226545
+        },
+        {
+          "day": "2026-04-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01491282
+        },
+        {
+          "day": "2026-04-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.04375057
+        },
+        {
+          "day": "2026-04-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01541112
+        },
+        {
+          "day": "2026-04-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01111868
+        },
+        {
+          "day": "2026-04-28",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00099739
+        },
+        {
+          "day": "2026-04-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.06618578
+        },
+        {
+          "day": "2026-04-30",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00536373
+        },
+        {
+          "day": "2026-05-01",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.03679981
+        },
+        {
+          "day": "2026-05-02",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02831028
+        },
+        {
+          "day": "2026-05-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01893218
+        },
+        {
+          "day": "2026-05-04",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.05198885
+        },
+        {
+          "day": "2026-05-05",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02124169
+        },
+        {
+          "day": "2026-05-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.11190379
+        },
+        {
+          "day": "2026-05-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.13935287
+        },
+        {
+          "day": "2026-05-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01687337
+        },
+        {
+          "day": "2026-05-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.06870435
+        },
+        {
+          "day": "2026-05-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.04989135
+        },
+        {
+          "day": "2026-05-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02073423
+        },
+        {
+          "day": "2026-05-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01177997
+        },
+        {
+          "day": "2026-05-13",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02917609
+        },
+        {
+          "day": "2026-05-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.02879878
+        },
+        {
+          "day": "2026-05-15",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": 0.29147229
+        },
+        {
+          "day": "2026-05-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.04494568
+        },
+        {
+          "day": "2026-05-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.0508415
+        },
+        {
+          "day": "2026-05-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.03541544
+        },
+        {
+          "day": "2026-05-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.02634694
+        },
+        {
+          "day": "2026-05-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00122405
+        },
+        {
+          "day": "2026-05-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00688172
+        },
+        {
+          "day": "2026-05-22",
+          "realized_pnl": 508.870459,
+          "trades": 2,
+          "return_pct": 0.02239866
+        },
+        {
+          "day": "2026-05-23",
+          "realized_pnl": 0.0,
+          "trades": 2,
+          "return_pct": 0.00070515
+        },
+        {
+          "day": "2026-05-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00401139
+        },
+        {
+          "day": "2026-05-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01965604
+        },
+        {
+          "day": "2026-05-26",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00161696
+        },
+        {
+          "day": "2026-05-27",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00301013
+        },
+        {
+          "day": "2026-05-28",
+          "realized_pnl": 0.985913,
+          "trades": 3,
+          "return_pct": 0.01225426
+        },
+        {
+          "day": "2026-05-29",
+          "realized_pnl": 0.197182,
+          "trades": 6,
+          "return_pct": 0.00197794
+        },
+        {
+          "day": "2026-05-30",
+          "realized_pnl": -713.614886,
+          "trades": 12,
+          "return_pct": -0.37340754
+        },
+        {
+          "day": "2026-05-31",
+          "realized_pnl": 0.0,
+          "trades": 11,
+          "return_pct": 0.01524151
+        },
+        {
+          "day": "2026-06-01",
+          "realized_pnl": 0.0,
+          "trades": 10,
+          "return_pct": 0.08213566
+        },
+        {
+          "day": "2026-06-02",
+          "realized_pnl": 649.730769,
+          "trades": 1,
+          "return_pct": 0.15116461
+        },
+        {
+          "day": "2026-06-03",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00605518
+        },
+        {
+          "day": "2026-06-04",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": -0.0047081
+        },
+        {
+          "day": "2026-06-05",
+          "realized_pnl": 0.0,
+          "trades": 1,
+          "return_pct": -0.02974906
+        },
+        {
+          "day": "2026-06-06",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00542275
+        },
+        {
+          "day": "2026-06-07",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00202173
+        },
+        {
+          "day": "2026-06-08",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.06068828
+        },
+        {
+          "day": "2026-06-09",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.04249023
+        },
+        {
+          "day": "2026-06-10",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.04315446
+        },
+        {
+          "day": "2026-06-11",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00077467
+        },
+        {
+          "day": "2026-06-12",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01801586
+        },
+        {
+          "day": "2026-06-13",
+          "realized_pnl": 0.0,
+          "trades": 6,
+          "return_pct": -0.01539234
+        },
+        {
+          "day": "2026-06-14",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00653529
+        },
+        {
+          "day": "2026-06-15",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02911752
+        },
+        {
+          "day": "2026-06-16",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.01915592
+        },
+        {
+          "day": "2026-06-17",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.06853061
+        },
+        {
+          "day": "2026-06-18",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.08365891
+        },
+        {
+          "day": "2026-06-19",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00046579
+        },
+        {
+          "day": "2026-06-20",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.00931504
+        },
+        {
+          "day": "2026-06-21",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.27988865
+        },
+        {
+          "day": "2026-06-22",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.06041544
+        },
+        {
+          "day": "2026-06-23",
+          "realized_pnl": -3.199656,
+          "trades": 1,
+          "return_pct": 0.00710928
+        },
+        {
+          "day": "2026-06-24",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": 0.01406868
+        },
+        {
+          "day": "2026-06-25",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.00876663
+        },
+        {
+          "day": "2026-06-26",
+          "realized_pnl": 676.746959,
+          "trades": 7,
+          "return_pct": 0.20255699
+        },
+        {
+          "day": "2026-06-27",
+          "realized_pnl": 0.0,
+          "trades": 2,
+          "return_pct": 0.05622599
+        },
+        {
+          "day": "2026-06-28",
+          "realized_pnl": 247.272727,
+          "trades": 0,
+          "return_pct": 0.11266827
+        },
+        {
+          "day": "2026-06-29",
+          "realized_pnl": 0.0,
+          "trades": 0,
+          "return_pct": -0.02720564
+        },
+        {
+          "day": "2026-06-30",
+          "realized_pnl": 0.0,
+          "trades": 4,
+          "return_pct": -0.01888384
+        },
+        {
+          "day": "2026-07-01",
+          "realized_pnl": 116.666666,
+          "trades": 1,
+          "return_pct": 0.10851091
+        },
+        {
+          "day": "2026-07-02",
+          "realized_pnl": 101.5,
+          "trades": 19,
+          "return_pct": 0.03090737
+        },
+        {
+          "day": "2026-07-03",
+          "realized_pnl": -246.4298,
+          "trades": 2,
+          "return_pct": 0.01575139
+        }
+      ]
+    }
+  },
+  "defaultYear": 2026
+}

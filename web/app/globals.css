@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * "Ink & Brass" design tokens (docs/plans/0002-ui-elevation-design.md).
+ * Dark is the default (:root); the .light class overrides for the light theme.
+ * A single brass accent replaces the retired pink→coral gradient; P/L semantics
+ * stay distinct from the accent. Money figures render in IBM Plex Mono elsewhere.
+ */
+@layer base {
+  :root {
+    --background: 216 22% 6%; /* #0B0D10 cool ink */
+    --foreground: 214 15% 92%; /* #EAECEF */
+    --card: 218 16% 9%; /* #13161B raised */
+    --card-foreground: 214 15% 92%;
+    --popover: 218 16% 9%;
+    --popover-foreground: 214 15% 92%;
+    --primary: 214 15% 92%;
+    --primary-foreground: 216 22% 6%;
+    --secondary: 217 14% 15%; /* hover/active surfaces */
+    --secondary-foreground: 214 15% 92%;
+    --muted: 217 14% 15%;
+    --muted-foreground: 214 9% 58%; /* #8A919C */
+    --accent: 217 14% 15%;
+    --accent-foreground: 214 15% 92%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 216 13% 17%; /* #232830 hairline */
+    --input: 216 13% 17%;
+    --ring: 41 62% 57%; /* brass focus */
+    --radius: 0.625rem;
+
+    /* accent = brass (single, restrained) */
+    --accent-brass: 41 62% 57%; /* #D6A94E */
+
+    /* P/L semantics — MUST stay distinct from the brass accent. */
+    --pnl-pos: 152 50% 53%; /* #4CC38A */
+    --pnl-neg: 11 74% 60%; /* #E5674E clay-coral */
+    --pnl-flat: 214 9% 58%;
+
+    /* Chart series: gain, loss, brass, slate-blue, violet. */
+    --chart-1: 152 50% 53%;
+    --chart-2: 11 74% 60%;
+    --chart-3: 41 62% 57%;
+    --chart-4: 226 100% 71%; /* #6B8AFF */
+    --chart-5: 261 68% 74%; /* #A98BEF */
+  }
+
+  .light {
+    --background: 220 20% 97%; /* #F6F7F9 */
+    --foreground: 220 26% 10%; /* #131720 */
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 10%;
+    --primary: 220 26% 10%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 16% 95%;
+    --secondary-foreground: 220 26% 10%;
+    --muted: 220 16% 95%;
+    --muted-foreground: 220 9% 39%; /* #5A626E */
+    --accent: 220 16% 95%;
+    --accent-foreground: 220 26% 10%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 16% 91%; /* #E4E7EC */
+    --input: 220 16% 91%;
+    --ring: 41 62% 44%;
+
+    --accent-brass: 41 62% 44%; /* #B4862B */
+
+    --pnl-pos: 158 79% 33%; /* #12996B */
+    --pnl-neg: 13 61% 51%; /* #CE5638 */
+    --pnl-flat: 220 9% 39%;
+
+    --chart-1: 158 79% 33%;
+    --chart-2: 13 61% 51%;
+    --chart-3: 41 62% 44%;
+    --chart-4: 226 55% 52%;
+    --chart-5: 261 46% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Signature figure treatment — mono tabular numerals with tight tracking. */
+  .num {
+    font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  @keyframes breathe {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.03);
+    }
+  }
+}
+
+/* Honor reduced-motion for all animation + transitions (spec §4). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

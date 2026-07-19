@@ -1,0 +1,261 @@
+{
+  "7d": {
+    "range": "7d",
+    "items": [
+      {
+        "category": "Soccer",
+        "trades": 3,
+        "volume": 1378.499994,
+        "realized_pnl": 1143.986352,
+        "win_rate": 1.0,
+        "exposure": 2190.8296,
+        "pnl_share_pct": 100.0
+      },
+      {
+        "category": "Basketball",
+        "trades": 0,
+        "volume": 0.0,
+        "realized_pnl": 0.0,
+        "win_rate": 0.0,
+        "exposure": 181.25,
+        "pnl_share_pct": 0.0
+      }
+    ]
+  },
+  "30d": {
+    "range": "30d",
+    "items": [
+      {
+        "category": "Soccer",
+        "trades": 3,
+        "volume": 1383.49965,
+        "realized_pnl": 1138.986696,
+        "win_rate": 0.8571428571428571,
+        "exposure": 2190.8296,
+        "pnl_share_pct": 100.0
+      },
+      {
+        "category": "Basketball",
+        "trades": 0,
+        "volume": 0.0,
+        "realized_pnl": 0.0,
+        "win_rate": 0.0,
+        "exposure": 181.25,
+        "pnl_share_pct": 0.0
+      }
+    ]
+  },
+  "90d": {
+    "range": "90d",
+    "items": [
+      {
+        "category": "Soccer",
+        "trades": 3,
+        "volume": 1637.499649,
+        "realized_pnl": 1754.217465,
+        "win_rate": 0.8888888888888888,
+        "exposure": 2190.8296,
+        "pnl_share_pct": 107.9441360579867
+      },
+      {
+        "category": "AI & Tech",
+        "trades": 5,
+        "volume": 247.999467,
+        "realized_pnl": 536.875653,
+        "win_rate": 1.0,
+        "exposure": 0.0,
+        "pnl_share_pct": 33.036142718857526
+      },
+      {
+        "category": "Basketball",
+        "trades": 1,
+        "volume": 98.0,
+        "realized_pnl": 80.5,
+        "win_rate": 1.0,
+        "exposure": 181.25,
+        "pnl_share_pct": 4.953492440954537
+      },
+      {
+        "category": "Social & Media",
+        "trades": 3,
+        "volume": 60.999444,
+        "realized_pnl": -60.999444,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -3.7535439100177586
+      },
+      {
+        "category": "Chess",
+        "trades": 0,
+        "volume": 150.0,
+        "realized_pnl": -150.0,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -9.230110138424601
+      },
+      {
+        "category": "Politics & World",
+        "trades": 1,
+        "volume": 179.998287,
+        "realized_pnl": -179.998287,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -11.076026758251741
+      },
+      {
+        "category": "Economics & Finance",
+        "trades": 4,
+        "volume": 445.424851,
+        "realized_pnl": -355.479351,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -21.87409041110465
+      }
+    ]
+  },
+  "ytd": {
+    "range": "ytd",
+    "items": [
+      {
+        "category": "Soccer",
+        "trades": 3,
+        "volume": 1637.499649,
+        "realized_pnl": 1754.217465,
+        "win_rate": 0.8888888888888888,
+        "exposure": 2190.8296,
+        "pnl_share_pct": 107.9441360579867
+      },
+      {
+        "category": "AI & Tech",
+        "trades": 5,
+        "volume": 247.999467,
+        "realized_pnl": 536.875653,
+        "win_rate": 1.0,
+        "exposure": 0.0,
+        "pnl_share_pct": 33.036142718857526
+      },
+      {
+        "category": "Basketball",
+        "trades": 1,
+        "volume": 98.0,
+        "realized_pnl": 80.5,
+        "win_rate": 1.0,
+        "exposure": 181.25,
+        "pnl_share_pct": 4.953492440954537
+      },
+      {
+        "category": "Social & Media",
+        "trades": 3,
+        "volume": 60.999444,
+        "realized_pnl": -60.999444,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -3.7535439100177586
+      },
+      {
+        "category": "Chess",
+        "trades": 0,
+        "volume": 150.0,
+        "realized_pnl": -150.0,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -9.230110138424601
+      },
+      {
+        "category": "Politics & World",
+        "trades": 1,
+        "volume": 179.998287,
+        "realized_pnl": -179.998287,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -11.076026758251741
+      },
+      {
+        "category": "Economics & Finance",
+        "trades": 4,
+        "volume": 445.424851,
+        "realized_pnl": -355.479351,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -21.87409041110465
+      }
+    ]
+  },
+  "all": {
+    "range": "all",
+    "items": [
+      {
+        "category": "Soccer",
+        "trades": 3,
+        "volume": 1637.499649,
+        "realized_pnl": 1754.217465,
+        "win_rate": 0.8888888888888888,
+        "exposure": 2190.8296,
+        "pnl_share_pct": 87.06794806691313
+      },
+      {
+        "category": "AI & Tech",
+        "trades": 5,
+        "volume": 247.999467,
+        "realized_pnl": 536.875653,
+        "win_rate": 1.0,
+        "exposure": 0.0,
+        "pnl_share_pct": 26.647016351415743
+      },
+      {
+        "category": "Basketball",
+        "trades": 1,
+        "volume": 98.0,
+        "realized_pnl": 80.5,
+        "win_rate": 1.0,
+        "exposure": 181.25,
+        "pnl_share_pct": 3.9954965443161328
+      },
+      {
+        "category": "Crypto",
+        "trades": 2,
+        "volume": 189.995213,
+        "realized_pnl": 56.251587,
+        "win_rate": 1.0,
+        "exposure": 0.0,
+        "pnl_share_pct": 2.791962999637246
+      },
+      {
+        "category": "Economics & Finance",
+        "trades": 5,
+        "volume": 626.423201,
+        "realized_pnl": -28.587816,
+        "win_rate": 0.2,
+        "exposure": 0.0,
+        "pnl_share_pct": -1.418913292391869
+      },
+      {
+        "category": "Social & Media",
+        "trades": 6,
+        "volume": 122.807194,
+        "realized_pnl": -54.490247,
+        "win_rate": 0.5,
+        "exposure": 0.0,
+        "pnl_share_pct": -2.704541535247609
+      },
+      {
+        "category": "Chess",
+        "trades": 0,
+        "volume": 150.0,
+        "realized_pnl": -150.0,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -7.445024616738135
+      },
+      {
+        "category": "Politics & World",
+        "trades": 1,
+        "volume": 179.998287,
+        "realized_pnl": -179.998287,
+        "win_rate": 0.0,
+        "exposure": 0.0,
+        "pnl_share_pct": -8.93394451790464
+      }
+    ]
+  }
+}

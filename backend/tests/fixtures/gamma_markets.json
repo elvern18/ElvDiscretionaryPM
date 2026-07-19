@@ -1,0 +1,20 @@
+[
+  {
+    "id": "501",
+    "question": "Will France win the 2026 World Cup?",
+    "conditionId": "0x9ad70669",
+    "slug": "france-world-cup-2026",
+    "endDate": "2026-07-19T00:00:00Z",
+    "startDate": "2025-06-01T00:00:00Z",
+    "closed": true,
+    "active": false,
+    "outcomes": "[\"Yes\", \"No\"]",
+    "outcomePrices": "[\"1\", \"0\"]",
+    "umaResolutionStatus": "resolved",
+    "negRisk": true,
+    "clobTokenIds": "[\"55512340669\", \"55512340670\"]",
+    "volume": 123456.78,
+    "liquidity": 9876.54,
+    "resolutionSource": "https://fifa.com"
+  }
+]

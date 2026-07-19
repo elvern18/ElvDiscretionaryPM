@@ -1,0 +1,28 @@
+{
+  "status": "1",
+  "message": "OK",
+  "result": [
+    {
+      "blockNumber": "52000000",
+      "timeStamp": "1732024219",
+      "hash": "0xdeposit01",
+      "from": "0xexternalwallet",
+      "to": "0xf5fdDBCe123348",
+      "value": "1000000000",
+      "contractAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+      "tokenSymbol": "USDC.e",
+      "logIndex": "12"
+    },
+    {
+      "blockNumber": "52500000",
+      "timeStamp": "1782500000",
+      "hash": "0xwithdraw01",
+      "from": "0xf5fdDBCe123348",
+      "to": "0xexternalwallet",
+      "value": "250000000",
+      "contractAddress": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+      "tokenSymbol": "USDC.e",
+      "logIndex": "5"
+    }
+  ]
+}

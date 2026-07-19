@@ -1,0 +1,6374 @@
+{
+  "7d": {
+    "range": "7d",
+    "resolution": "daily",
+    "points": [
+      {
+        "day": "2026-06-26",
+        "equity": 2189.935259,
+        "net_flow": 0.0,
+        "daily_return": 0.20255699,
+        "cum_return": 3.13857815
+      },
+      {
+        "day": "2026-06-27",
+        "equity": 2313.066531,
+        "net_flow": 0.0,
+        "daily_return": 0.05622599,
+        "cum_return": 3.37127379
+      },
+      {
+        "day": "2026-06-28",
+        "equity": 2573.675729,
+        "net_flow": 0.0,
+        "daily_return": 0.11266827,
+        "cum_return": 3.86377763
+      },
+      {
+        "day": "2026-06-29",
+        "equity": 2503.657228,
+        "net_flow": 0.0,
+        "daily_return": -0.02720564,
+        "cum_return": 3.73145544
+      },
+      {
+        "day": "2026-06-30",
+        "equity": 2456.378558,
+        "net_flow": 0.0,
+        "daily_return": -0.01888384,
+        "cum_return": 3.64210738
+      },
+      {
+        "day": "2026-07-01",
+        "equity": 2722.922442,
+        "net_flow": 0.0,
+        "daily_return": 0.10851091,
+        "cum_return": 4.14582669
+      },
+      {
+        "day": "2026-07-02",
+        "equity": 2807.0808,
+        "net_flow": 0.0,
+        "daily_return": 0.03090737,
+        "cum_return": 4.30487064
+      },
+      {
+        "day": "2026-07-03",
+        "equity": 2851.296214,
+        "net_flow": 0.0,
+        "daily_return": 0.01575139,
+        "cum_return": 4.3884297
+      }
+    ]
+  },
+  "30d": {
+    "range": "30d",
+    "resolution": "daily",
+    "points": [
+      {
+        "day": "2026-06-03",
+        "equity": 1623.471058,
+        "net_flow": 0.0,
+        "daily_return": 0.00605518,
+        "cum_return": 2.06806414
+      },
+      {
+        "day": "2026-06-04",
+        "equity": 1615.8276,
+        "net_flow": 0.0,
+        "daily_return": -0.0047081,
+        "cum_return": 2.0536194
+      },
+      {
+        "day": "2026-06-05",
+        "equity": 1567.758242,
+        "net_flow": 0.0,
+        "daily_return": -0.02974906,
+        "cum_return": 1.96277708
+      },
+      {
+        "day": "2026-06-06",
+        "equity": 1559.256684,
+        "net_flow": 0.0,
+        "daily_return": -0.00542275,
+        "cum_return": 1.94671069
+      },
+      {
+        "day": "2026-06-07",
+        "equity": 1562.409081,
+        "net_flow": 0.0,
+        "daily_return": 0.00202173,
+        "cum_return": 1.95266814
+      },
+      {
+        "day": "2026-06-08",
+        "equity": 1657.228993,
+        "net_flow": 0.0,
+        "daily_return": 0.06068828,
+        "cum_return": 2.13186048
+      },
+      {
+        "day": "2026-06-09",
+        "equity": 1586.81296,
+        "net_flow": 0.0,
+        "daily_return": -0.04249023,
+        "cum_return": 1.99878702
+      },
+      {
+        "day": "2026-06-10",
+        "equity": 1655.29101,
+        "net_flow": 0.0,
+        "daily_return": 0.04315446,
+        "cum_return": 2.12819805
+      },
+      {
+        "day": "2026-06-11",
+        "equity": 1654.008713,
+        "net_flow": 0.0,
+        "daily_return": -0.00077467,
+        "cum_return": 2.12577474
+      },
+      {
+        "day": "2026-06-12",
+        "equity": 1624.210318,
+        "net_flow": 0.0,
+        "daily_return": -0.01801586,
+        "cum_return": 2.06946121
+      },
+      {
+        "day": "2026-06-13",
+        "equity": 1599.209912,
+        "net_flow": 0.0,
+        "daily_return": -0.01539234,
+        "cum_return": 2.022215
+      },
+      {
+        "day": "2026-06-14",
+        "equity": 1588.758616,
+        "net_flow": 0.0,
+        "daily_return": -0.00653529,
+        "cum_return": 2.00246396
+      },
+      {
+        "day": "2026-06-15",
+        "equity": 1542.497903,
+        "net_flow": 0.0,
+        "daily_return": -0.02911752,
+        "cum_return": 1.91503965
+      },
+      {
+        "day": "2026-06-16",
+        "equity": 1512.949934,
+        "net_flow": 0.0,
+        "daily_return": -0.01915592,
+        "cum_return": 1.85919938
+      },
+      {
+        "day": "2026-06-17",
+        "equity": 1616.63332,
+        "net_flow": 0.0,
+        "daily_return": 0.06853061,
+        "cum_return": 2.05514206
+      },
+      {
+        "day": "2026-06-18",
+        "equity": 1481.387537,
+        "net_flow": 0.0,
+        "daily_return": -0.08365891,
+        "cum_return": 1.79955221
+      },
+      {
+        "day": "2026-06-19",
+        "equity": 1482.077548,
+        "net_flow": 0.0,
+        "daily_return": 0.00046579,
+        "cum_return": 1.8008562
+      },
+      {
+        "day": "2026-06-20",
+        "equity": 1495.88316,
+        "net_flow": 0.0,
+        "daily_return": 0.00931504,
+        "cum_return": 1.82694629
+      },
+      {
+        "day": "2026-06-21",
+        "equity": 1914.563875,
+        "net_flow": 0.0,
+        "daily_return": 0.27988865,
+        "cum_return": 2.61817646
+      },
+      {
+        "day": "2026-06-22",
+        "equity": 1798.894662,
+        "net_flow": 0.0,
+        "daily_return": -0.06041544,
+        "cum_return": 2.39958275
+      },
+      {
+        "day": "2026-06-23",
+        "equity": 1811.6835,
+        "net_flow": 0.0,
+        "daily_return": 0.00710928,
+        "cum_return": 2.42375132
+      },
+      {
+        "day": "2026-06-24",
+        "equity": 1837.171493,
+        "net_flow": 0.0,
+        "daily_return": 0.01406868,
+        "cum_return": 2.47191898
+      },
+      {
+        "day": "2026-06-25",
+        "equity": 1821.065682,
+        "net_flow": 0.0,
+        "daily_return": -0.00876663,
+        "cum_return": 2.44148193
+      },
+      {
+        "day": "2026-06-26",
+        "equity": 2189.935259,
+        "net_flow": 0.0,
+        "daily_return": 0.20255699,
+        "cum_return": 3.13857815
+      },
+      {
+        "day": "2026-06-27",
+        "equity": 2313.066531,
+        "net_flow": 0.0,
+        "daily_return": 0.05622599,
+        "cum_return": 3.37127379
+      },
+      {
+        "day": "2026-06-28",
+        "equity": 2573.675729,
+        "net_flow": 0.0,
+        "daily_return": 0.11266827,
+        "cum_return": 3.86377763
+      },
+      {
+        "day": "2026-06-29",
+        "equity": 2503.657228,
+        "net_flow": 0.0,
+        "daily_return": -0.02720564,
+        "cum_return": 3.73145544
+      },
+      {
+        "day": "2026-06-30",
+        "equity": 2456.378558,
+        "net_flow": 0.0,
+        "daily_return": -0.01888384,
+        "cum_return": 3.64210738
+      },
+      {
+        "day": "2026-07-01",
+        "equity": 2722.922442,
+        "net_flow": 0.0,
+        "daily_return": 0.10851091,
+        "cum_return": 4.14582669
+      },
+      {
+        "day": "2026-07-02",
+        "equity": 2807.0808,
+        "net_flow": 0.0,
+        "daily_return": 0.03090737,
+        "cum_return": 4.30487064
+      },
+      {
+        "day": "2026-07-03",
+        "equity": 2851.296214,
+        "net_flow": 0.0,
+        "daily_return": 0.01575139,
+        "cum_return": 4.3884297
+      }
+    ]
+  },
+  "90d": {
+    "range": "90d",
+    "resolution": "daily",
+    "points": [
+      {
+        "day": "2026-04-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-07",
+        "equity": 1104.497522,
+        "net_flow": 0.0,
+        "daily_return": -0.00949945,
+        "cum_return": 1.08729883
+      },
+      {
+        "day": "2026-04-08",
+        "equity": 1108.357386,
+        "net_flow": 0.0,
+        "daily_return": 0.00349468,
+        "cum_return": 1.09459327
+      },
+      {
+        "day": "2026-04-09",
+        "equity": 1110.940721,
+        "net_flow": 0.0,
+        "daily_return": 0.00233078,
+        "cum_return": 1.0994753
+      },
+      {
+        "day": "2026-04-10",
+        "equity": 1109.428371,
+        "net_flow": 0.0,
+        "daily_return": -0.00136132,
+        "cum_return": 1.09661724
+      },
+      {
+        "day": "2026-04-11",
+        "equity": 1115.011621,
+        "net_flow": 0.0,
+        "daily_return": 0.00503255,
+        "cum_return": 1.10716856
+      },
+      {
+        "day": "2026-04-12",
+        "equity": 1095.059031,
+        "net_flow": 0.0,
+        "daily_return": -0.01789451,
+        "cum_return": 1.06946181
+      },
+      {
+        "day": "2026-04-13",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": -0.01145249,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-14",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-15",
+        "equity": 1136.516681,
+        "net_flow": 0.0,
+        "daily_return": 0.04988259,
+        "cum_return": 1.1478092
+      },
+      {
+        "day": "2026-04-16",
+        "equity": 1102.988874,
+        "net_flow": 0.0,
+        "daily_return": -0.0295005,
+        "cum_return": 1.08444776
+      },
+      {
+        "day": "2026-04-17",
+        "equity": 1102.576455,
+        "net_flow": 0.0,
+        "daily_return": -0.00037391,
+        "cum_return": 1.08366837
+      },
+      {
+        "day": "2026-04-18",
+        "equity": 1140.962764,
+        "net_flow": 0.0,
+        "daily_return": 0.0348151,
+        "cum_return": 1.15621149
+      },
+      {
+        "day": "2026-04-19",
+        "equity": 1150.299897,
+        "net_flow": 0.0,
+        "daily_return": 0.00818356,
+        "cum_return": 1.17385697
+      },
+      {
+        "day": "2026-04-20",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": -0.00672867,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-21",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-22",
+        "equity": 1157.676419,
+        "net_flow": 0.0,
+        "daily_return": 0.01323039,
+        "cum_return": 1.18779724
+      },
+      {
+        "day": "2026-04-23",
+        "equity": 1160.29908,
+        "net_flow": 0.0,
+        "daily_return": 0.00226545,
+        "cum_return": 1.1927536
+      },
+      {
+        "day": "2026-04-24",
+        "equity": 1177.602416,
+        "net_flow": 0.0,
+        "daily_return": 0.01491282,
+        "cum_return": 1.22545375
+      },
+      {
+        "day": "2026-04-25",
+        "equity": 1229.12319,
+        "net_flow": 0.0,
+        "daily_return": 0.04375057,
+        "cum_return": 1.32281861
+      },
+      {
+        "day": "2026-04-26",
+        "equity": 1248.065359,
+        "net_flow": 0.0,
+        "daily_return": 0.01541112,
+        "cum_return": 1.35861585
+      },
+      {
+        "day": "2026-04-27",
+        "equity": 1234.188518,
+        "net_flow": 0.0,
+        "daily_return": -0.01111868,
+        "cum_return": 1.33239115
+      },
+      {
+        "day": "2026-04-28",
+        "equity": 1235.419488,
+        "net_flow": 0.0,
+        "daily_return": 0.00099739,
+        "cum_return": 1.33471746
+      },
+      {
+        "day": "2026-04-29",
+        "equity": 1317.186694,
+        "net_flow": 0.0,
+        "daily_return": 0.06618578,
+        "cum_return": 1.48924257
+      },
+      {
+        "day": "2026-04-30",
+        "equity": 1310.121661,
+        "net_flow": 0.0,
+        "daily_return": -0.00536373,
+        "cum_return": 1.47589094
+      },
+      {
+        "day": "2026-05-01",
+        "equity": 1358.333895,
+        "net_flow": 0.0,
+        "daily_return": 0.03679981,
+        "cum_return": 1.56700327
+      },
+      {
+        "day": "2026-05-02",
+        "equity": 1319.879084,
+        "net_flow": 0.0,
+        "daily_return": -0.02831028,
+        "cum_return": 1.49433069
+      },
+      {
+        "day": "2026-05-03",
+        "equity": 1344.86727,
+        "net_flow": 0.0,
+        "daily_return": 0.01893218,
+        "cum_return": 1.54155381
+      },
+      {
+        "day": "2026-05-04",
+        "equity": 1414.785371,
+        "net_flow": 0.0,
+        "daily_return": 0.05198885,
+        "cum_return": 1.67368626
+      },
+      {
+        "day": "2026-05-05",
+        "equity": 1384.732943,
+        "net_flow": 0.0,
+        "daily_return": -0.02124169,
+        "cum_return": 1.61689265
+      },
+      {
+        "day": "2026-05-06",
+        "equity": 1229.776071,
+        "net_flow": 0.0,
+        "daily_return": -0.11190379,
+        "cum_return": 1.32405244
+      },
+      {
+        "day": "2026-05-07",
+        "equity": 1401.148893,
+        "net_flow": 0.0,
+        "daily_return": 0.13935287,
+        "cum_return": 1.64791581
+      },
+      {
+        "day": "2026-05-08",
+        "equity": 1424.791002,
+        "net_flow": 0.0,
+        "daily_return": 0.01687337,
+        "cum_return": 1.69259508
+      },
+      {
+        "day": "2026-05-09",
+        "equity": 1522.680337,
+        "net_flow": 0.0,
+        "daily_return": 0.06870435,
+        "cum_return": 1.87758807
+      },
+      {
+        "day": "2026-05-10",
+        "equity": 1446.711765,
+        "net_flow": 0.0,
+        "daily_return": -0.04989135,
+        "cum_return": 1.73402132
+      },
+      {
+        "day": "2026-05-11",
+        "equity": 1416.715312,
+        "net_flow": 0.0,
+        "daily_return": -0.02073423,
+        "cum_return": 1.6773335
+      },
+      {
+        "day": "2026-05-12",
+        "equity": 1400.026443,
+        "net_flow": 0.0,
+        "daily_return": -0.01177997,
+        "cum_return": 1.64579458
+      },
+      {
+        "day": "2026-05-13",
+        "equity": 1359.179149,
+        "net_flow": 0.0,
+        "daily_return": -0.02917609,
+        "cum_return": 1.56860065
+      },
+      {
+        "day": "2026-05-14",
+        "equity": 1398.321854,
+        "net_flow": 0.0,
+        "daily_return": 0.02879878,
+        "cum_return": 1.64257322
+      },
+      {
+        "day": "2026-05-15",
+        "equity": 1805.893931,
+        "net_flow": 0.0,
+        "daily_return": 0.29147229,
+        "cum_return": 2.41281009
+      },
+      {
+        "day": "2026-05-16",
+        "equity": 1887.061054,
+        "net_flow": 0.0,
+        "daily_return": 0.04494568,
+        "cum_return": 2.56620115
+      },
+      {
+        "day": "2026-05-17",
+        "equity": 1791.120036,
+        "net_flow": 0.0,
+        "daily_return": -0.0508415,
+        "cum_return": 2.38489013
+      },
+      {
+        "day": "2026-05-18",
+        "equity": 1854.55334,
+        "net_flow": 0.0,
+        "daily_return": 0.03541544,
+        "cum_return": 2.5047675
+      },
+      {
+        "day": "2026-05-19",
+        "equity": 1903.415148,
+        "net_flow": 0.0,
+        "daily_return": 0.02634694,
+        "cum_return": 2.5971074
+      },
+      {
+        "day": "2026-05-20",
+        "equity": 1901.085278,
+        "net_flow": 0.0,
+        "daily_return": -0.00122405,
+        "cum_return": 2.59270437
+      },
+      {
+        "day": "2026-05-21",
+        "equity": 1914.168021,
+        "net_flow": 0.0,
+        "daily_return": 0.00688172,
+        "cum_return": 2.61742837
+      },
+      {
+        "day": "2026-05-22",
+        "equity": 1957.042824,
+        "net_flow": 0.0,
+        "daily_return": 0.02239866,
+        "cum_return": 2.69845393
+      },
+      {
+        "day": "2026-05-23",
+        "equity": 1958.42284,
+        "net_flow": 0.0,
+        "daily_return": 0.00070515,
+        "cum_return": 2.70106191
+      },
+      {
+        "day": "2026-05-24",
+        "equity": 1966.278835,
+        "net_flow": 0.0,
+        "daily_return": 0.00401139,
+        "cum_return": 2.7159083
+      },
+      {
+        "day": "2026-05-25",
+        "equity": 2004.928084,
+        "net_flow": 0.0,
+        "daily_return": 0.01965604,
+        "cum_return": 2.78894833
+      },
+      {
+        "day": "2026-05-26",
+        "equity": 2001.686195,
+        "net_flow": 0.0,
+        "daily_return": -0.00161696,
+        "cum_return": 2.78282176
+      },
+      {
+        "day": "2026-05-27",
+        "equity": 2007.711528,
+        "net_flow": 0.0,
+        "daily_return": 0.00301013,
+        "cum_return": 2.79420854
+      },
+      {
+        "day": "2026-05-28",
+        "equity": 2032.314543,
+        "net_flow": 0.0,
+        "daily_return": 0.01225426,
+        "cum_return": 2.84070375
+      },
+      {
+        "day": "2026-05-29",
+        "equity": 2036.334336,
+        "net_flow": 0.0,
+        "daily_return": 0.00197794,
+        "cum_return": 2.84830042
+      },
+      {
+        "day": "2026-05-30",
+        "equity": 1275.951732,
+        "net_flow": 0.0,
+        "daily_return": -0.37340754,
+        "cum_return": 1.41131601
+      },
+      {
+        "day": "2026-05-31",
+        "equity": 1295.399158,
+        "net_flow": 0.0,
+        "daily_return": 0.01524151,
+        "cum_return": 1.4480681
+      },
+      {
+        "day": "2026-06-01",
+        "equity": 1401.797626,
+        "net_flow": 0.0,
+        "daily_return": 0.08213566,
+        "cum_return": 1.64914179
+      },
+      {
+        "day": "2026-06-02",
+        "equity": 1613.699821,
+        "net_flow": 0.0,
+        "daily_return": 0.15116461,
+        "cum_return": 2.04959829
+      },
+      {
+        "day": "2026-06-03",
+        "equity": 1623.471058,
+        "net_flow": 0.0,
+        "daily_return": 0.00605518,
+        "cum_return": 2.06806414
+      },
+      {
+        "day": "2026-06-04",
+        "equity": 1615.8276,
+        "net_flow": 0.0,
+        "daily_return": -0.0047081,
+        "cum_return": 2.0536194
+      },
+      {
+        "day": "2026-06-05",
+        "equity": 1567.758242,
+        "net_flow": 0.0,
+        "daily_return": -0.02974906,
+        "cum_return": 1.96277708
+      },
+      {
+        "day": "2026-06-06",
+        "equity": 1559.256684,
+        "net_flow": 0.0,
+        "daily_return": -0.00542275,
+        "cum_return": 1.94671069
+      },
+      {
+        "day": "2026-06-07",
+        "equity": 1562.409081,
+        "net_flow": 0.0,
+        "daily_return": 0.00202173,
+        "cum_return": 1.95266814
+      },
+      {
+        "day": "2026-06-08",
+        "equity": 1657.228993,
+        "net_flow": 0.0,
+        "daily_return": 0.06068828,
+        "cum_return": 2.13186048
+      },
+      {
+        "day": "2026-06-09",
+        "equity": 1586.81296,
+        "net_flow": 0.0,
+        "daily_return": -0.04249023,
+        "cum_return": 1.99878702
+      },
+      {
+        "day": "2026-06-10",
+        "equity": 1655.29101,
+        "net_flow": 0.0,
+        "daily_return": 0.04315446,
+        "cum_return": 2.12819805
+      },
+      {
+        "day": "2026-06-11",
+        "equity": 1654.008713,
+        "net_flow": 0.0,
+        "daily_return": -0.00077467,
+        "cum_return": 2.12577474
+      },
+      {
+        "day": "2026-06-12",
+        "equity": 1624.210318,
+        "net_flow": 0.0,
+        "daily_return": -0.01801586,
+        "cum_return": 2.06946121
+      },
+      {
+        "day": "2026-06-13",
+        "equity": 1599.209912,
+        "net_flow": 0.0,
+        "daily_return": -0.01539234,
+        "cum_return": 2.022215
+      },
+      {
+        "day": "2026-06-14",
+        "equity": 1588.758616,
+        "net_flow": 0.0,
+        "daily_return": -0.00653529,
+        "cum_return": 2.00246396
+      },
+      {
+        "day": "2026-06-15",
+        "equity": 1542.497903,
+        "net_flow": 0.0,
+        "daily_return": -0.02911752,
+        "cum_return": 1.91503965
+      },
+      {
+        "day": "2026-06-16",
+        "equity": 1512.949934,
+        "net_flow": 0.0,
+        "daily_return": -0.01915592,
+        "cum_return": 1.85919938
+      },
+      {
+        "day": "2026-06-17",
+        "equity": 1616.63332,
+        "net_flow": 0.0,
+        "daily_return": 0.06853061,
+        "cum_return": 2.05514206
+      },
+      {
+        "day": "2026-06-18",
+        "equity": 1481.387537,
+        "net_flow": 0.0,
+        "daily_return": -0.08365891,
+        "cum_return": 1.79955221
+      },
+      {
+        "day": "2026-06-19",
+        "equity": 1482.077548,
+        "net_flow": 0.0,
+        "daily_return": 0.00046579,
+        "cum_return": 1.8008562
+      },
+      {
+        "day": "2026-06-20",
+        "equity": 1495.88316,
+        "net_flow": 0.0,
+        "daily_return": 0.00931504,
+        "cum_return": 1.82694629
+      },
+      {
+        "day": "2026-06-21",
+        "equity": 1914.563875,
+        "net_flow": 0.0,
+        "daily_return": 0.27988865,
+        "cum_return": 2.61817646
+      },
+      {
+        "day": "2026-06-22",
+        "equity": 1798.894662,
+        "net_flow": 0.0,
+        "daily_return": -0.06041544,
+        "cum_return": 2.39958275
+      },
+      {
+        "day": "2026-06-23",
+        "equity": 1811.6835,
+        "net_flow": 0.0,
+        "daily_return": 0.00710928,
+        "cum_return": 2.42375132
+      },
+      {
+        "day": "2026-06-24",
+        "equity": 1837.171493,
+        "net_flow": 0.0,
+        "daily_return": 0.01406868,
+        "cum_return": 2.47191898
+      },
+      {
+        "day": "2026-06-25",
+        "equity": 1821.065682,
+        "net_flow": 0.0,
+        "daily_return": -0.00876663,
+        "cum_return": 2.44148193
+      },
+      {
+        "day": "2026-06-26",
+        "equity": 2189.935259,
+        "net_flow": 0.0,
+        "daily_return": 0.20255699,
+        "cum_return": 3.13857815
+      },
+      {
+        "day": "2026-06-27",
+        "equity": 2313.066531,
+        "net_flow": 0.0,
+        "daily_return": 0.05622599,
+        "cum_return": 3.37127379
+      },
+      {
+        "day": "2026-06-28",
+        "equity": 2573.675729,
+        "net_flow": 0.0,
+        "daily_return": 0.11266827,
+        "cum_return": 3.86377763
+      },
+      {
+        "day": "2026-06-29",
+        "equity": 2503.657228,
+        "net_flow": 0.0,
+        "daily_return": -0.02720564,
+        "cum_return": 3.73145544
+      },
+      {
+        "day": "2026-06-30",
+        "equity": 2456.378558,
+        "net_flow": 0.0,
+        "daily_return": -0.01888384,
+        "cum_return": 3.64210738
+      },
+      {
+        "day": "2026-07-01",
+        "equity": 2722.922442,
+        "net_flow": 0.0,
+        "daily_return": 0.10851091,
+        "cum_return": 4.14582669
+      },
+      {
+        "day": "2026-07-02",
+        "equity": 2807.0808,
+        "net_flow": 0.0,
+        "daily_return": 0.03090737,
+        "cum_return": 4.30487064
+      },
+      {
+        "day": "2026-07-03",
+        "equity": 2851.296214,
+        "net_flow": 0.0,
+        "daily_return": 0.01575139,
+        "cum_return": 4.3884297
+      }
+    ]
+  },
+  "ytd": {
+    "range": "ytd",
+    "resolution": "daily",
+    "points": [
+      {
+        "day": "2026-01-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-07",
+        "equity": 1104.497522,
+        "net_flow": 0.0,
+        "daily_return": -0.00949945,
+        "cum_return": 1.08729883
+      },
+      {
+        "day": "2026-04-08",
+        "equity": 1108.357386,
+        "net_flow": 0.0,
+        "daily_return": 0.00349468,
+        "cum_return": 1.09459327
+      },
+      {
+        "day": "2026-04-09",
+        "equity": 1110.940721,
+        "net_flow": 0.0,
+        "daily_return": 0.00233078,
+        "cum_return": 1.0994753
+      },
+      {
+        "day": "2026-04-10",
+        "equity": 1109.428371,
+        "net_flow": 0.0,
+        "daily_return": -0.00136132,
+        "cum_return": 1.09661724
+      },
+      {
+        "day": "2026-04-11",
+        "equity": 1115.011621,
+        "net_flow": 0.0,
+        "daily_return": 0.00503255,
+        "cum_return": 1.10716856
+      },
+      {
+        "day": "2026-04-12",
+        "equity": 1095.059031,
+        "net_flow": 0.0,
+        "daily_return": -0.01789451,
+        "cum_return": 1.06946181
+      },
+      {
+        "day": "2026-04-13",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": -0.01145249,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-14",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-15",
+        "equity": 1136.516681,
+        "net_flow": 0.0,
+        "daily_return": 0.04988259,
+        "cum_return": 1.1478092
+      },
+      {
+        "day": "2026-04-16",
+        "equity": 1102.988874,
+        "net_flow": 0.0,
+        "daily_return": -0.0295005,
+        "cum_return": 1.08444776
+      },
+      {
+        "day": "2026-04-17",
+        "equity": 1102.576455,
+        "net_flow": 0.0,
+        "daily_return": -0.00037391,
+        "cum_return": 1.08366837
+      },
+      {
+        "day": "2026-04-18",
+        "equity": 1140.962764,
+        "net_flow": 0.0,
+        "daily_return": 0.0348151,
+        "cum_return": 1.15621149
+      },
+      {
+        "day": "2026-04-19",
+        "equity": 1150.299897,
+        "net_flow": 0.0,
+        "daily_return": 0.00818356,
+        "cum_return": 1.17385697
+      },
+      {
+        "day": "2026-04-20",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": -0.00672867,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-21",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-22",
+        "equity": 1157.676419,
+        "net_flow": 0.0,
+        "daily_return": 0.01323039,
+        "cum_return": 1.18779724
+      },
+      {
+        "day": "2026-04-23",
+        "equity": 1160.29908,
+        "net_flow": 0.0,
+        "daily_return": 0.00226545,
+        "cum_return": 1.1927536
+      },
+      {
+        "day": "2026-04-24",
+        "equity": 1177.602416,
+        "net_flow": 0.0,
+        "daily_return": 0.01491282,
+        "cum_return": 1.22545375
+      },
+      {
+        "day": "2026-04-25",
+        "equity": 1229.12319,
+        "net_flow": 0.0,
+        "daily_return": 0.04375057,
+        "cum_return": 1.32281861
+      },
+      {
+        "day": "2026-04-26",
+        "equity": 1248.065359,
+        "net_flow": 0.0,
+        "daily_return": 0.01541112,
+        "cum_return": 1.35861585
+      },
+      {
+        "day": "2026-04-27",
+        "equity": 1234.188518,
+        "net_flow": 0.0,
+        "daily_return": -0.01111868,
+        "cum_return": 1.33239115
+      },
+      {
+        "day": "2026-04-28",
+        "equity": 1235.419488,
+        "net_flow": 0.0,
+        "daily_return": 0.00099739,
+        "cum_return": 1.33471746
+      },
+      {
+        "day": "2026-04-29",
+        "equity": 1317.186694,
+        "net_flow": 0.0,
+        "daily_return": 0.06618578,
+        "cum_return": 1.48924257
+      },
+      {
+        "day": "2026-04-30",
+        "equity": 1310.121661,
+        "net_flow": 0.0,
+        "daily_return": -0.00536373,
+        "cum_return": 1.47589094
+      },
+      {
+        "day": "2026-05-01",
+        "equity": 1358.333895,
+        "net_flow": 0.0,
+        "daily_return": 0.03679981,
+        "cum_return": 1.56700327
+      },
+      {
+        "day": "2026-05-02",
+        "equity": 1319.879084,
+        "net_flow": 0.0,
+        "daily_return": -0.02831028,
+        "cum_return": 1.49433069
+      },
+      {
+        "day": "2026-05-03",
+        "equity": 1344.86727,
+        "net_flow": 0.0,
+        "daily_return": 0.01893218,
+        "cum_return": 1.54155381
+      },
+      {
+        "day": "2026-05-04",
+        "equity": 1414.785371,
+        "net_flow": 0.0,
+        "daily_return": 0.05198885,
+        "cum_return": 1.67368626
+      },
+      {
+        "day": "2026-05-05",
+        "equity": 1384.732943,
+        "net_flow": 0.0,
+        "daily_return": -0.02124169,
+        "cum_return": 1.61689265
+      },
+      {
+        "day": "2026-05-06",
+        "equity": 1229.776071,
+        "net_flow": 0.0,
+        "daily_return": -0.11190379,
+        "cum_return": 1.32405244
+      },
+      {
+        "day": "2026-05-07",
+        "equity": 1401.148893,
+        "net_flow": 0.0,
+        "daily_return": 0.13935287,
+        "cum_return": 1.64791581
+      },
+      {
+        "day": "2026-05-08",
+        "equity": 1424.791002,
+        "net_flow": 0.0,
+        "daily_return": 0.01687337,
+        "cum_return": 1.69259508
+      },
+      {
+        "day": "2026-05-09",
+        "equity": 1522.680337,
+        "net_flow": 0.0,
+        "daily_return": 0.06870435,
+        "cum_return": 1.87758807
+      },
+      {
+        "day": "2026-05-10",
+        "equity": 1446.711765,
+        "net_flow": 0.0,
+        "daily_return": -0.04989135,
+        "cum_return": 1.73402132
+      },
+      {
+        "day": "2026-05-11",
+        "equity": 1416.715312,
+        "net_flow": 0.0,
+        "daily_return": -0.02073423,
+        "cum_return": 1.6773335
+      },
+      {
+        "day": "2026-05-12",
+        "equity": 1400.026443,
+        "net_flow": 0.0,
+        "daily_return": -0.01177997,
+        "cum_return": 1.64579458
+      },
+      {
+        "day": "2026-05-13",
+        "equity": 1359.179149,
+        "net_flow": 0.0,
+        "daily_return": -0.02917609,
+        "cum_return": 1.56860065
+      },
+      {
+        "day": "2026-05-14",
+        "equity": 1398.321854,
+        "net_flow": 0.0,
+        "daily_return": 0.02879878,
+        "cum_return": 1.64257322
+      },
+      {
+        "day": "2026-05-15",
+        "equity": 1805.893931,
+        "net_flow": 0.0,
+        "daily_return": 0.29147229,
+        "cum_return": 2.41281009
+      },
+      {
+        "day": "2026-05-16",
+        "equity": 1887.061054,
+        "net_flow": 0.0,
+        "daily_return": 0.04494568,
+        "cum_return": 2.56620115
+      },
+      {
+        "day": "2026-05-17",
+        "equity": 1791.120036,
+        "net_flow": 0.0,
+        "daily_return": -0.0508415,
+        "cum_return": 2.38489013
+      },
+      {
+        "day": "2026-05-18",
+        "equity": 1854.55334,
+        "net_flow": 0.0,
+        "daily_return": 0.03541544,
+        "cum_return": 2.5047675
+      },
+      {
+        "day": "2026-05-19",
+        "equity": 1903.415148,
+        "net_flow": 0.0,
+        "daily_return": 0.02634694,
+        "cum_return": 2.5971074
+      },
+      {
+        "day": "2026-05-20",
+        "equity": 1901.085278,
+        "net_flow": 0.0,
+        "daily_return": -0.00122405,
+        "cum_return": 2.59270437
+      },
+      {
+        "day": "2026-05-21",
+        "equity": 1914.168021,
+        "net_flow": 0.0,
+        "daily_return": 0.00688172,
+        "cum_return": 2.61742837
+      },
+      {
+        "day": "2026-05-22",
+        "equity": 1957.042824,
+        "net_flow": 0.0,
+        "daily_return": 0.02239866,
+        "cum_return": 2.69845393
+      },
+      {
+        "day": "2026-05-23",
+        "equity": 1958.42284,
+        "net_flow": 0.0,
+        "daily_return": 0.00070515,
+        "cum_return": 2.70106191
+      },
+      {
+        "day": "2026-05-24",
+        "equity": 1966.278835,
+        "net_flow": 0.0,
+        "daily_return": 0.00401139,
+        "cum_return": 2.7159083
+      },
+      {
+        "day": "2026-05-25",
+        "equity": 2004.928084,
+        "net_flow": 0.0,
+        "daily_return": 0.01965604,
+        "cum_return": 2.78894833
+      },
+      {
+        "day": "2026-05-26",
+        "equity": 2001.686195,
+        "net_flow": 0.0,
+        "daily_return": -0.00161696,
+        "cum_return": 2.78282176
+      },
+      {
+        "day": "2026-05-27",
+        "equity": 2007.711528,
+        "net_flow": 0.0,
+        "daily_return": 0.00301013,
+        "cum_return": 2.79420854
+      },
+      {
+        "day": "2026-05-28",
+        "equity": 2032.314543,
+        "net_flow": 0.0,
+        "daily_return": 0.01225426,
+        "cum_return": 2.84070375
+      },
+      {
+        "day": "2026-05-29",
+        "equity": 2036.334336,
+        "net_flow": 0.0,
+        "daily_return": 0.00197794,
+        "cum_return": 2.84830042
+      },
+      {
+        "day": "2026-05-30",
+        "equity": 1275.951732,
+        "net_flow": 0.0,
+        "daily_return": -0.37340754,
+        "cum_return": 1.41131601
+      },
+      {
+        "day": "2026-05-31",
+        "equity": 1295.399158,
+        "net_flow": 0.0,
+        "daily_return": 0.01524151,
+        "cum_return": 1.4480681
+      },
+      {
+        "day": "2026-06-01",
+        "equity": 1401.797626,
+        "net_flow": 0.0,
+        "daily_return": 0.08213566,
+        "cum_return": 1.64914179
+      },
+      {
+        "day": "2026-06-02",
+        "equity": 1613.699821,
+        "net_flow": 0.0,
+        "daily_return": 0.15116461,
+        "cum_return": 2.04959829
+      },
+      {
+        "day": "2026-06-03",
+        "equity": 1623.471058,
+        "net_flow": 0.0,
+        "daily_return": 0.00605518,
+        "cum_return": 2.06806414
+      },
+      {
+        "day": "2026-06-04",
+        "equity": 1615.8276,
+        "net_flow": 0.0,
+        "daily_return": -0.0047081,
+        "cum_return": 2.0536194
+      },
+      {
+        "day": "2026-06-05",
+        "equity": 1567.758242,
+        "net_flow": 0.0,
+        "daily_return": -0.02974906,
+        "cum_return": 1.96277708
+      },
+      {
+        "day": "2026-06-06",
+        "equity": 1559.256684,
+        "net_flow": 0.0,
+        "daily_return": -0.00542275,
+        "cum_return": 1.94671069
+      },
+      {
+        "day": "2026-06-07",
+        "equity": 1562.409081,
+        "net_flow": 0.0,
+        "daily_return": 0.00202173,
+        "cum_return": 1.95266814
+      },
+      {
+        "day": "2026-06-08",
+        "equity": 1657.228993,
+        "net_flow": 0.0,
+        "daily_return": 0.06068828,
+        "cum_return": 2.13186048
+      },
+      {
+        "day": "2026-06-09",
+        "equity": 1586.81296,
+        "net_flow": 0.0,
+        "daily_return": -0.04249023,
+        "cum_return": 1.99878702
+      },
+      {
+        "day": "2026-06-10",
+        "equity": 1655.29101,
+        "net_flow": 0.0,
+        "daily_return": 0.04315446,
+        "cum_return": 2.12819805
+      },
+      {
+        "day": "2026-06-11",
+        "equity": 1654.008713,
+        "net_flow": 0.0,
+        "daily_return": -0.00077467,
+        "cum_return": 2.12577474
+      },
+      {
+        "day": "2026-06-12",
+        "equity": 1624.210318,
+        "net_flow": 0.0,
+        "daily_return": -0.01801586,
+        "cum_return": 2.06946121
+      },
+      {
+        "day": "2026-06-13",
+        "equity": 1599.209912,
+        "net_flow": 0.0,
+        "daily_return": -0.01539234,
+        "cum_return": 2.022215
+      },
+      {
+        "day": "2026-06-14",
+        "equity": 1588.758616,
+        "net_flow": 0.0,
+        "daily_return": -0.00653529,
+        "cum_return": 2.00246396
+      },
+      {
+        "day": "2026-06-15",
+        "equity": 1542.497903,
+        "net_flow": 0.0,
+        "daily_return": -0.02911752,
+        "cum_return": 1.91503965
+      },
+      {
+        "day": "2026-06-16",
+        "equity": 1512.949934,
+        "net_flow": 0.0,
+        "daily_return": -0.01915592,
+        "cum_return": 1.85919938
+      },
+      {
+        "day": "2026-06-17",
+        "equity": 1616.63332,
+        "net_flow": 0.0,
+        "daily_return": 0.06853061,
+        "cum_return": 2.05514206
+      },
+      {
+        "day": "2026-06-18",
+        "equity": 1481.387537,
+        "net_flow": 0.0,
+        "daily_return": -0.08365891,
+        "cum_return": 1.79955221
+      },
+      {
+        "day": "2026-06-19",
+        "equity": 1482.077548,
+        "net_flow": 0.0,
+        "daily_return": 0.00046579,
+        "cum_return": 1.8008562
+      },
+      {
+        "day": "2026-06-20",
+        "equity": 1495.88316,
+        "net_flow": 0.0,
+        "daily_return": 0.00931504,
+        "cum_return": 1.82694629
+      },
+      {
+        "day": "2026-06-21",
+        "equity": 1914.563875,
+        "net_flow": 0.0,
+        "daily_return": 0.27988865,
+        "cum_return": 2.61817646
+      },
+      {
+        "day": "2026-06-22",
+        "equity": 1798.894662,
+        "net_flow": 0.0,
+        "daily_return": -0.06041544,
+        "cum_return": 2.39958275
+      },
+      {
+        "day": "2026-06-23",
+        "equity": 1811.6835,
+        "net_flow": 0.0,
+        "daily_return": 0.00710928,
+        "cum_return": 2.42375132
+      },
+      {
+        "day": "2026-06-24",
+        "equity": 1837.171493,
+        "net_flow": 0.0,
+        "daily_return": 0.01406868,
+        "cum_return": 2.47191898
+      },
+      {
+        "day": "2026-06-25",
+        "equity": 1821.065682,
+        "net_flow": 0.0,
+        "daily_return": -0.00876663,
+        "cum_return": 2.44148193
+      },
+      {
+        "day": "2026-06-26",
+        "equity": 2189.935259,
+        "net_flow": 0.0,
+        "daily_return": 0.20255699,
+        "cum_return": 3.13857815
+      },
+      {
+        "day": "2026-06-27",
+        "equity": 2313.066531,
+        "net_flow": 0.0,
+        "daily_return": 0.05622599,
+        "cum_return": 3.37127379
+      },
+      {
+        "day": "2026-06-28",
+        "equity": 2573.675729,
+        "net_flow": 0.0,
+        "daily_return": 0.11266827,
+        "cum_return": 3.86377763
+      },
+      {
+        "day": "2026-06-29",
+        "equity": 2503.657228,
+        "net_flow": 0.0,
+        "daily_return": -0.02720564,
+        "cum_return": 3.73145544
+      },
+      {
+        "day": "2026-06-30",
+        "equity": 2456.378558,
+        "net_flow": 0.0,
+        "daily_return": -0.01888384,
+        "cum_return": 3.64210738
+      },
+      {
+        "day": "2026-07-01",
+        "equity": 2722.922442,
+        "net_flow": 0.0,
+        "daily_return": 0.10851091,
+        "cum_return": 4.14582669
+      },
+      {
+        "day": "2026-07-02",
+        "equity": 2807.0808,
+        "net_flow": 0.0,
+        "daily_return": 0.03090737,
+        "cum_return": 4.30487064
+      },
+      {
+        "day": "2026-07-03",
+        "equity": 2851.296214,
+        "net_flow": 0.0,
+        "daily_return": 0.01575139,
+        "cum_return": 4.3884297
+      }
+    ]
+  },
+  "all": {
+    "range": "all",
+    "resolution": "daily",
+    "points": [
+      {
+        "day": "2024-11-19",
+        "equity": 950.500877,
+        "net_flow": 710.848799,
+        "daily_return": 0.79627327,
+        "cum_return": 0.79627327
+      },
+      {
+        "day": "2024-11-20",
+        "equity": 776.622586,
+        "net_flow": 0.0,
+        "daily_return": -0.18293333,
+        "cum_return": 0.46767501
+      },
+      {
+        "day": "2024-11-21",
+        "equity": 774.312186,
+        "net_flow": 0.0,
+        "daily_return": -0.00297493,
+        "cum_return": 0.46330878
+      },
+      {
+        "day": "2024-11-22",
+        "equity": 774.312186,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 0.46330878
+      },
+      {
+        "day": "2024-11-23",
+        "equity": 753.624192,
+        "net_flow": 0.0,
+        "daily_return": -0.0267179,
+        "cum_return": 0.42421225
+      },
+      {
+        "day": "2024-11-24",
+        "equity": 779.747041,
+        "net_flow": 0.0,
+        "daily_return": 0.03466296,
+        "cum_return": 0.47357966
+      },
+      {
+        "day": "2024-11-25",
+        "equity": 726.445362,
+        "net_flow": 0.0,
+        "daily_return": -0.06835765,
+        "cum_return": 0.37284921
+      },
+      {
+        "day": "2024-11-26",
+        "equity": 734.27399,
+        "net_flow": 0.0,
+        "daily_return": 0.01077662,
+        "cum_return": 0.38764389
+      },
+      {
+        "day": "2024-11-27",
+        "equity": 740.377328,
+        "net_flow": 0.0,
+        "daily_return": 0.00831207,
+        "cum_return": 0.39917809
+      },
+      {
+        "day": "2024-11-28",
+        "equity": 747.582688,
+        "net_flow": 0.0,
+        "daily_return": 0.00973201,
+        "cum_return": 0.4127949
+      },
+      {
+        "day": "2024-11-29",
+        "equity": 765.272837,
+        "net_flow": 0.0,
+        "daily_return": 0.02366313,
+        "cum_return": 0.44622606
+      },
+      {
+        "day": "2024-11-30",
+        "equity": 783.993381,
+        "net_flow": 0.0,
+        "daily_return": 0.02446258,
+        "cum_return": 0.48160447
+      },
+      {
+        "day": "2024-12-01",
+        "equity": 825.328521,
+        "net_flow": 0.0,
+        "daily_return": 0.05272384,
+        "cum_return": 0.55972035
+      },
+      {
+        "day": "2024-12-02",
+        "equity": 788.261688,
+        "net_flow": 0.0,
+        "daily_return": -0.04491161,
+        "cum_return": 0.48967079
+      },
+      {
+        "day": "2024-12-03",
+        "equity": 786.010809,
+        "net_flow": 0.0,
+        "daily_return": -0.0028555,
+        "cum_return": 0.48541704
+      },
+      {
+        "day": "2024-12-04",
+        "equity": 800.193929,
+        "net_flow": 0.0,
+        "daily_return": 0.01804443,
+        "cum_return": 0.51222055
+      },
+      {
+        "day": "2024-12-05",
+        "equity": 790.216742,
+        "net_flow": 0.0,
+        "daily_return": -0.01246846,
+        "cum_return": 0.49336549
+      },
+      {
+        "day": "2024-12-06",
+        "equity": 845.188014,
+        "net_flow": 0.0,
+        "daily_return": 0.0695648,
+        "cum_return": 0.59725117
+      },
+      {
+        "day": "2024-12-07",
+        "equity": 844.116724,
+        "net_flow": 0.0,
+        "daily_return": -0.00126752,
+        "cum_return": 0.59522662
+      },
+      {
+        "day": "2024-12-08",
+        "equity": 843.049134,
+        "net_flow": 0.0,
+        "daily_return": -0.00126474,
+        "cum_return": 0.59320907
+      },
+      {
+        "day": "2024-12-09",
+        "equity": 732.271442,
+        "net_flow": 0.0,
+        "daily_return": -0.13140123,
+        "cum_return": 0.38385944
+      },
+      {
+        "day": "2024-12-10",
+        "equity": 890.802626,
+        "net_flow": 0.0,
+        "daily_return": 0.21649238,
+        "cum_return": 0.68345446
+      },
+      {
+        "day": "2024-12-11",
+        "equity": 843.13533,
+        "net_flow": 0.0,
+        "daily_return": -0.0535105,
+        "cum_return": 0.59337197
+      },
+      {
+        "day": "2024-12-12",
+        "equity": 881.706059,
+        "net_flow": 0.0,
+        "daily_return": 0.04574678,
+        "cum_return": 0.66626361
+      },
+      {
+        "day": "2024-12-13",
+        "equity": 854.737687,
+        "net_flow": 0.0,
+        "daily_return": -0.03058658,
+        "cum_return": 0.6152983
+      },
+      {
+        "day": "2024-12-14",
+        "equity": 869.954203,
+        "net_flow": 0.0,
+        "daily_return": 0.01780256,
+        "cum_return": 0.64405475
+      },
+      {
+        "day": "2024-12-15",
+        "equity": 853.710262,
+        "net_flow": 0.0,
+        "daily_return": -0.01867218,
+        "cum_return": 0.61335666
+      },
+      {
+        "day": "2024-12-16",
+        "equity": 836.830243,
+        "net_flow": 0.0,
+        "daily_return": -0.01977254,
+        "cum_return": 0.5814565
+      },
+      {
+        "day": "2024-12-17",
+        "equity": 820.852015,
+        "net_flow": 0.0,
+        "daily_return": -0.01909375,
+        "cum_return": 0.55126057
+      },
+      {
+        "day": "2024-12-18",
+        "equity": 832.231195,
+        "net_flow": 0.0,
+        "daily_return": 0.01386264,
+        "cum_return": 0.57276514
+      },
+      {
+        "day": "2024-12-19",
+        "equity": 863.729915,
+        "net_flow": 0.0,
+        "daily_return": 0.03784852,
+        "cum_return": 0.63229198
+      },
+      {
+        "day": "2024-12-20",
+        "equity": 846.418635,
+        "net_flow": 0.0,
+        "daily_return": -0.02004247,
+        "cum_return": 0.59957681
+      },
+      {
+        "day": "2024-12-21",
+        "equity": 834.704235,
+        "net_flow": 0.0,
+        "daily_return": -0.01383996,
+        "cum_return": 0.57743873
+      },
+      {
+        "day": "2024-12-22",
+        "equity": 833.402635,
+        "net_flow": 0.0,
+        "daily_return": -0.00155935,
+        "cum_return": 0.57497895
+      },
+      {
+        "day": "2024-12-23",
+        "equity": 1122.379229,
+        "net_flow": 0.0,
+        "daily_return": 0.34674308,
+        "cum_return": 1.121092
+      },
+      {
+        "day": "2024-12-24",
+        "equity": 1121.337949,
+        "net_flow": 0.0,
+        "daily_return": -0.00092774,
+        "cum_return": 1.11912417
+      },
+      {
+        "day": "2024-12-25",
+        "equity": 1118.995069,
+        "net_flow": 0.0,
+        "daily_return": -0.00208936,
+        "cum_return": 1.11469655
+      },
+      {
+        "day": "2024-12-26",
+        "equity": 1117.823629,
+        "net_flow": 0.0,
+        "daily_return": -0.00104687,
+        "cum_return": 1.11248274
+      },
+      {
+        "day": "2024-12-27",
+        "equity": 1117.172829,
+        "net_flow": 0.0,
+        "daily_return": -0.0005822,
+        "cum_return": 1.11125285
+      },
+      {
+        "day": "2024-12-28",
+        "equity": 1116.001389,
+        "net_flow": 0.0,
+        "daily_return": -0.00104858,
+        "cum_return": 1.10903904
+      },
+      {
+        "day": "2024-12-29",
+        "equity": 1115.480749,
+        "net_flow": 0.0,
+        "daily_return": -0.00046652,
+        "cum_return": 1.10805513
+      },
+      {
+        "day": "2024-12-30",
+        "equity": 1115.871229,
+        "net_flow": 0.0,
+        "daily_return": 0.00035006,
+        "cum_return": 1.10879306
+      },
+      {
+        "day": "2024-12-31",
+        "equity": 1115.610909,
+        "net_flow": 0.0,
+        "daily_return": -0.00023329,
+        "cum_return": 1.10830111
+      },
+      {
+        "day": "2025-01-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": -0.00046669,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-01-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-02-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-03-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-04-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-05-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-06-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-07-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-08-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-09-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-10-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-11-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2025-12-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-01-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-02-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-07",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-08",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-09",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-10",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-11",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-12",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-13",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-14",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-15",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-16",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-17",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-18",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-19",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-20",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-21",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-22",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-23",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-24",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-25",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-26",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-27",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-28",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-29",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-30",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-03-31",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-01",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-02",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-03",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-04",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-05",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-06",
+        "equity": 1115.090269,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.10731719
+      },
+      {
+        "day": "2026-04-07",
+        "equity": 1104.497522,
+        "net_flow": 0.0,
+        "daily_return": -0.00949945,
+        "cum_return": 1.08729883
+      },
+      {
+        "day": "2026-04-08",
+        "equity": 1108.357386,
+        "net_flow": 0.0,
+        "daily_return": 0.00349468,
+        "cum_return": 1.09459327
+      },
+      {
+        "day": "2026-04-09",
+        "equity": 1110.940721,
+        "net_flow": 0.0,
+        "daily_return": 0.00233078,
+        "cum_return": 1.0994753
+      },
+      {
+        "day": "2026-04-10",
+        "equity": 1109.428371,
+        "net_flow": 0.0,
+        "daily_return": -0.00136132,
+        "cum_return": 1.09661724
+      },
+      {
+        "day": "2026-04-11",
+        "equity": 1115.011621,
+        "net_flow": 0.0,
+        "daily_return": 0.00503255,
+        "cum_return": 1.10716856
+      },
+      {
+        "day": "2026-04-12",
+        "equity": 1095.059031,
+        "net_flow": 0.0,
+        "daily_return": -0.01789451,
+        "cum_return": 1.06946181
+      },
+      {
+        "day": "2026-04-13",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": -0.01145249,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-14",
+        "equity": 1082.517882,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.04576132
+      },
+      {
+        "day": "2026-04-15",
+        "equity": 1136.516681,
+        "net_flow": 0.0,
+        "daily_return": 0.04988259,
+        "cum_return": 1.1478092
+      },
+      {
+        "day": "2026-04-16",
+        "equity": 1102.988874,
+        "net_flow": 0.0,
+        "daily_return": -0.0295005,
+        "cum_return": 1.08444776
+      },
+      {
+        "day": "2026-04-17",
+        "equity": 1102.576455,
+        "net_flow": 0.0,
+        "daily_return": -0.00037391,
+        "cum_return": 1.08366837
+      },
+      {
+        "day": "2026-04-18",
+        "equity": 1140.962764,
+        "net_flow": 0.0,
+        "daily_return": 0.0348151,
+        "cum_return": 1.15621149
+      },
+      {
+        "day": "2026-04-19",
+        "equity": 1150.299897,
+        "net_flow": 0.0,
+        "daily_return": 0.00818356,
+        "cum_return": 1.17385697
+      },
+      {
+        "day": "2026-04-20",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": -0.00672867,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-21",
+        "equity": 1142.559905,
+        "net_flow": 0.0,
+        "daily_return": 0.0,
+        "cum_return": 1.15922979
+      },
+      {
+        "day": "2026-04-22",
+        "equity": 1157.676419,
+        "net_flow": 0.0,
+        "daily_return": 0.01323039,
+        "cum_return": 1.18779724
+      },
+      {
+        "day": "2026-04-23",
+        "equity": 1160.29908,
+        "net_flow": 0.0,
+        "daily_return": 0.00226545,
+        "cum_return": 1.1927536
+      },
+      {
+        "day": "2026-04-24",
+        "equity": 1177.602416,
+        "net_flow": 0.0,
+        "daily_return": 0.01491282,
+        "cum_return": 1.22545375
+      },
+      {
+        "day": "2026-04-25",
+        "equity": 1229.12319,
+        "net_flow": 0.0,
+        "daily_return": 0.04375057,
+        "cum_return": 1.32281861
+      },
+      {
+        "day": "2026-04-26",
+        "equity": 1248.065359,
+        "net_flow": 0.0,
+        "daily_return": 0.01541112,
+        "cum_return": 1.35861585
+      },
+      {
+        "day": "2026-04-27",
+        "equity": 1234.188518,
+        "net_flow": 0.0,
+        "daily_return": -0.01111868,
+        "cum_return": 1.33239115
+      },
+      {
+        "day": "2026-04-28",
+        "equity": 1235.419488,
+        "net_flow": 0.0,
+        "daily_return": 0.00099739,
+        "cum_return": 1.33471746
+      },
+      {
+        "day": "2026-04-29",
+        "equity": 1317.186694,
+        "net_flow": 0.0,
+        "daily_return": 0.06618578,
+        "cum_return": 1.48924257
+      },
+      {
+        "day": "2026-04-30",
+        "equity": 1310.121661,
+        "net_flow": 0.0,
+        "daily_return": -0.00536373,
+        "cum_return": 1.47589094
+      },
+      {
+        "day": "2026-05-01",
+        "equity": 1358.333895,
+        "net_flow": 0.0,
+        "daily_return": 0.03679981,
+        "cum_return": 1.56700327
+      },
+      {
+        "day": "2026-05-02",
+        "equity": 1319.879084,
+        "net_flow": 0.0,
+        "daily_return": -0.02831028,
+        "cum_return": 1.49433069
+      },
+      {
+        "day": "2026-05-03",
+        "equity": 1344.86727,
+        "net_flow": 0.0,
+        "daily_return": 0.01893218,
+        "cum_return": 1.54155381
+      },
+      {
+        "day": "2026-05-04",
+        "equity": 1414.785371,
+        "net_flow": 0.0,
+        "daily_return": 0.05198885,
+        "cum_return": 1.67368626
+      },
+      {
+        "day": "2026-05-05",
+        "equity": 1384.732943,
+        "net_flow": 0.0,
+        "daily_return": -0.02124169,
+        "cum_return": 1.61689265
+      },
+      {
+        "day": "2026-05-06",
+        "equity": 1229.776071,
+        "net_flow": 0.0,
+        "daily_return": -0.11190379,
+        "cum_return": 1.32405244
+      },
+      {
+        "day": "2026-05-07",
+        "equity": 1401.148893,
+        "net_flow": 0.0,
+        "daily_return": 0.13935287,
+        "cum_return": 1.64791581
+      },
+      {
+        "day": "2026-05-08",
+        "equity": 1424.791002,
+        "net_flow": 0.0,
+        "daily_return": 0.01687337,
+        "cum_return": 1.69259508
+      },
+      {
+        "day": "2026-05-09",
+        "equity": 1522.680337,
+        "net_flow": 0.0,
+        "daily_return": 0.06870435,
+        "cum_return": 1.87758807
+      },
+      {
+        "day": "2026-05-10",
+        "equity": 1446.711765,
+        "net_flow": 0.0,
+        "daily_return": -0.04989135,
+        "cum_return": 1.73402132
+      },
+      {
+        "day": "2026-05-11",
+        "equity": 1416.715312,
+        "net_flow": 0.0,
+        "daily_return": -0.02073423,
+        "cum_return": 1.6773335
+      },
+      {
+        "day": "2026-05-12",
+        "equity": 1400.026443,
+        "net_flow": 0.0,
+        "daily_return": -0.01177997,
+        "cum_return": 1.64579458
+      },
+      {
+        "day": "2026-05-13",
+        "equity": 1359.179149,
+        "net_flow": 0.0,
+        "daily_return": -0.02917609,
+        "cum_return": 1.56860065
+      },
+      {
+        "day": "2026-05-14",
+        "equity": 1398.321854,
+        "net_flow": 0.0,
+        "daily_return": 0.02879878,
+        "cum_return": 1.64257322
+      },
+      {
+        "day": "2026-05-15",
+        "equity": 1805.893931,
+        "net_flow": 0.0,
+        "daily_return": 0.29147229,
+        "cum_return": 2.41281009
+      },
+      {
+        "day": "2026-05-16",
+        "equity": 1887.061054,
+        "net_flow": 0.0,
+        "daily_return": 0.04494568,
+        "cum_return": 2.56620115
+      },
+      {
+        "day": "2026-05-17",
+        "equity": 1791.120036,
+        "net_flow": 0.0,
+        "daily_return": -0.0508415,
+        "cum_return": 2.38489013
+      },
+      {
+        "day": "2026-05-18",
+        "equity": 1854.55334,
+        "net_flow": 0.0,
+        "daily_return": 0.03541544,
+        "cum_return": 2.5047675
+      },
+      {
+        "day": "2026-05-19",
+        "equity": 1903.415148,
+        "net_flow": 0.0,
+        "daily_return": 0.02634694,
+        "cum_return": 2.5971074
+      },
+      {
+        "day": "2026-05-20",
+        "equity": 1901.085278,
+        "net_flow": 0.0,
+        "daily_return": -0.00122405,
+        "cum_return": 2.59270437
+      },
+      {
+        "day": "2026-05-21",
+        "equity": 1914.168021,
+        "net_flow": 0.0,
+        "daily_return": 0.00688172,
+        "cum_return": 2.61742837
+      },
+      {
+        "day": "2026-05-22",
+        "equity": 1957.042824,
+        "net_flow": 0.0,
+        "daily_return": 0.02239866,
+        "cum_return": 2.69845393
+      },
+      {
+        "day": "2026-05-23",
+        "equity": 1958.42284,
+        "net_flow": 0.0,
+        "daily_return": 0.00070515,
+        "cum_return": 2.70106191
+      },
+      {
+        "day": "2026-05-24",
+        "equity": 1966.278835,
+        "net_flow": 0.0,
+        "daily_return": 0.00401139,
+        "cum_return": 2.7159083
+      },
+      {
+        "day": "2026-05-25",
+        "equity": 2004.928084,
+        "net_flow": 0.0,
+        "daily_return": 0.01965604,
+        "cum_return": 2.78894833
+      },
+      {
+        "day": "2026-05-26",
+        "equity": 2001.686195,
+        "net_flow": 0.0,
+        "daily_return": -0.00161696,
+        "cum_return": 2.78282176
+      },
+      {
+        "day": "2026-05-27",
+        "equity": 2007.711528,
+        "net_flow": 0.0,
+        "daily_return": 0.00301013,
+        "cum_return": 2.79420854
+      },
+      {
+        "day": "2026-05-28",
+        "equity": 2032.314543,
+        "net_flow": 0.0,
+        "daily_return": 0.01225426,
+        "cum_return": 2.84070375
+      },
+      {
+        "day": "2026-05-29",
+        "equity": 2036.334336,
+        "net_flow": 0.0,
+        "daily_return": 0.00197794,
+        "cum_return": 2.84830042
+      },
+      {
+        "day": "2026-05-30",
+        "equity": 1275.951732,
+        "net_flow": 0.0,
+        "daily_return": -0.37340754,
+        "cum_return": 1.41131601
+      },
+      {
+        "day": "2026-05-31",
+        "equity": 1295.399158,
+        "net_flow": 0.0,
+        "daily_return": 0.01524151,
+        "cum_return": 1.4480681
+      },
+      {
+        "day": "2026-06-01",
+        "equity": 1401.797626,
+        "net_flow": 0.0,
+        "daily_return": 0.08213566,
+        "cum_return": 1.64914179
+      },
+      {
+        "day": "2026-06-02",
+        "equity": 1613.699821,
+        "net_flow": 0.0,
+        "daily_return": 0.15116461,
+        "cum_return": 2.04959829
+      },
+      {
+        "day": "2026-06-03",
+        "equity": 1623.471058,
+        "net_flow": 0.0,
+        "daily_return": 0.00605518,
+        "cum_return": 2.06806414
+      },
+      {
+        "day": "2026-06-04",
+        "equity": 1615.8276,
+        "net_flow": 0.0,
+        "daily_return": -0.0047081,
+        "cum_return": 2.0536194
+      },
+      {
+        "day": "2026-06-05",
+        "equity": 1567.758242,
+        "net_flow": 0.0,
+        "daily_return": -0.02974906,
+        "cum_return": 1.96277708
+      },
+      {
+        "day": "2026-06-06",
+        "equity": 1559.256684,
+        "net_flow": 0.0,
+        "daily_return": -0.00542275,
+        "cum_return": 1.94671069
+      },
+      {
+        "day": "2026-06-07",
+        "equity": 1562.409081,
+        "net_flow": 0.0,
+        "daily_return": 0.00202173,
+        "cum_return": 1.95266814
+      },
+      {
+        "day": "2026-06-08",
+        "equity": 1657.228993,
+        "net_flow": 0.0,
+        "daily_return": 0.06068828,
+        "cum_return": 2.13186048
+      },
+      {
+        "day": "2026-06-09",
+        "equity": 1586.81296,
+        "net_flow": 0.0,
+        "daily_return": -0.04249023,
+        "cum_return": 1.99878702
+      },
+      {
+        "day": "2026-06-10",
+        "equity": 1655.29101,
+        "net_flow": 0.0,
+        "daily_return": 0.04315446,
+        "cum_return": 2.12819805
+      },
+      {
+        "day": "2026-06-11",
+        "equity": 1654.008713,
+        "net_flow": 0.0,
+        "daily_return": -0.00077467,
+        "cum_return": 2.12577474
+      },
+      {
+        "day": "2026-06-12",
+        "equity": 1624.210318,
+        "net_flow": 0.0,
+        "daily_return": -0.01801586,
+        "cum_return": 2.06946121
+      },
+      {
+        "day": "2026-06-13",
+        "equity": 1599.209912,
+        "net_flow": 0.0,
+        "daily_return": -0.01539234,
+        "cum_return": 2.022215
+      },
+      {
+        "day": "2026-06-14",
+        "equity": 1588.758616,
+        "net_flow": 0.0,
+        "daily_return": -0.00653529,
+        "cum_return": 2.00246396
+      },
+      {
+        "day": "2026-06-15",
+        "equity": 1542.497903,
+        "net_flow": 0.0,
+        "daily_return": -0.02911752,
+        "cum_return": 1.91503965
+      },
+      {
+        "day": "2026-06-16",
+        "equity": 1512.949934,
+        "net_flow": 0.0,
+        "daily_return": -0.01915592,
+        "cum_return": 1.85919938
+      },
+      {
+        "day": "2026-06-17",
+        "equity": 1616.63332,
+        "net_flow": 0.0,
+        "daily_return": 0.06853061,
+        "cum_return": 2.05514206
+      },
+      {
+        "day": "2026-06-18",
+        "equity": 1481.387537,
+        "net_flow": 0.0,
+        "daily_return": -0.08365891,
+        "cum_return": 1.79955221
+      },
+      {
+        "day": "2026-06-19",
+        "equity": 1482.077548,
+        "net_flow": 0.0,
+        "daily_return": 0.00046579,
+        "cum_return": 1.8008562
+      },
+      {
+        "day": "2026-06-20",
+        "equity": 1495.88316,
+        "net_flow": 0.0,
+        "daily_return": 0.00931504,
+        "cum_return": 1.82694629
+      },
+      {
+        "day": "2026-06-21",
+        "equity": 1914.563875,
+        "net_flow": 0.0,
+        "daily_return": 0.27988865,
+        "cum_return": 2.61817646
+      },
+      {
+        "day": "2026-06-22",
+        "equity": 1798.894662,
+        "net_flow": 0.0,
+        "daily_return": -0.06041544,
+        "cum_return": 2.39958275
+      },
+      {
+        "day": "2026-06-23",
+        "equity": 1811.6835,
+        "net_flow": 0.0,
+        "daily_return": 0.00710928,
+        "cum_return": 2.42375132
+      },
+      {
+        "day": "2026-06-24",
+        "equity": 1837.171493,
+        "net_flow": 0.0,
+        "daily_return": 0.01406868,
+        "cum_return": 2.47191898
+      },
+      {
+        "day": "2026-06-25",
+        "equity": 1821.065682,
+        "net_flow": 0.0,
+        "daily_return": -0.00876663,
+        "cum_return": 2.44148193
+      },
+      {
+        "day": "2026-06-26",
+        "equity": 2189.935259,
+        "net_flow": 0.0,
+        "daily_return": 0.20255699,
+        "cum_return": 3.13857815
+      },
+      {
+        "day": "2026-06-27",
+        "equity": 2313.066531,
+        "net_flow": 0.0,
+        "daily_return": 0.05622599,
+        "cum_return": 3.37127379
+      },
+      {
+        "day": "2026-06-28",
+        "equity": 2573.675729,
+        "net_flow": 0.0,
+        "daily_return": 0.11266827,
+        "cum_return": 3.86377763
+      },
+      {
+        "day": "2026-06-29",
+        "equity": 2503.657228,
+        "net_flow": 0.0,
+        "daily_return": -0.02720564,
+        "cum_return": 3.73145544
+      },
+      {
+        "day": "2026-06-30",
+        "equity": 2456.378558,
+        "net_flow": 0.0,
+        "daily_return": -0.01888384,
+        "cum_return": 3.64210738
+      },
+      {
+        "day": "2026-07-01",
+        "equity": 2722.922442,
+        "net_flow": 0.0,
+        "daily_return": 0.10851091,
+        "cum_return": 4.14582669
+      },
+      {
+        "day": "2026-07-02",
+        "equity": 2807.0808,
+        "net_flow": 0.0,
+        "daily_return": 0.03090737,
+        "cum_return": 4.30487064
+      },
+      {
+        "day": "2026-07-03",
+        "equity": 2851.296214,
+        "net_flow": 0.0,
+        "daily_return": 0.01575139,
+        "cum_return": 4.3884297
+      }
+    ]
+  }
+}
